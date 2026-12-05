@@ -251,6 +251,17 @@
         id: field.id || `p${page.pageNumber}-${prefix}${fieldIndex}`,
         kind: field.kind || 'textarea',
       }));
+    /* fields.js(쪽 그림에서 읽은 입력칸)가 있으면 그것만 쓴다 */
+    const fixed = window.WORKBOOK_FIELDS;
+    if (fixed) {
+      return {
+        pageNumber: page.pageNumber,
+        src: page.src,
+        width: page.width || 623.622,
+        height: page.height || 870.236,
+        fields: withDefaults(fixed[page.pageNumber] || [], 'w'),
+      };
+    }
     const replaceFields = withDefaults(pageOverride.replace || [], 'replace-');
     const appendFields = withDefaults(pageOverride.append || [], 'extra-');
     const baseFields = pageOverride.replace ? replaceFields : withDefaults((page.fields || []).filter(keepField), 'f');
@@ -361,7 +372,7 @@
       const options = (field.options || []).map(String);
       return `
         <div class="wb-choice-shell" style="${fieldStyle(field)}">
-          <input class="wb-input wb-choice-value" type="text" readonly tabindex="-1" aria-hidden="true" ${attrs} />
+          <input class="wb-input wb-choice-value" type="text" readonly tabindex="-1" aria-hidden="true" data-options="${esc(JSON.stringify(options))}" ${attrs} />
           <div class="wb-choice${options.length === 1 ? ' single' : ''}" role="group" aria-label="${esc(label)}">
             ${options.map((option) => `<button class="wb-choice-option${options.length === 1 ? ' single' : ''}" type="button" data-choice-value="${esc(option)}" aria-pressed="false">${esc(option)}</button>`).join('')}
           </div>
@@ -861,6 +872,40 @@
     const width = Number(input.dataset.w) * canvasWidth;
     const height = Number(input.dataset.h) * canvasHeight;
     if (!width || !height) {
+      return;
+    }
+    if (input.dataset.fieldKind === 'choice') {
+      /* 고른 자리에 표시: 한 칸짜리는 체크, 여럿 중 하나는 동그라미 */
+      let options = [];
+      try {
+        options = JSON.parse(input.dataset.options || '[]');
+      } catch (error) {
+        options = [];
+      }
+      const count = Math.max(1, options.length);
+      const index = Math.max(0, options.indexOf(value));
+      const cellW = width / count;
+      const cx = x + cellW * (index + 0.5);
+      const cy = y + height / 2;
+      ctx.save();
+      ctx.strokeStyle = '#14181f';
+      ctx.lineWidth = Math.max(2, Math.min(cellW, height) * 0.09);
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+      if (count === 1) {
+        const r = Math.min(width, height) * 0.5;
+        ctx.beginPath();
+        ctx.moveTo(cx - r * 0.55, cy + r * 0.05);
+        ctx.lineTo(cx - r * 0.15, cy + r * 0.45);
+        ctx.lineTo(cx + r * 0.65, cy - r * 0.55);
+        ctx.stroke();
+      } else {
+        ctx.beginPath();
+        const radius = Math.max(6, Math.min(cellW, height) * 0.46);
+        ctx.ellipse(cx, cy, radius, radius, 0, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+      ctx.restore();
       return;
     }
     const multiline = input.dataset.fieldKind === 'textarea';
