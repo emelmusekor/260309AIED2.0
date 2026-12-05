@@ -36,16 +36,34 @@ FIXED = [
       desc="학회와 연구소가 함께 낸 한국형 인공지능 교육 프레임워크입니다. 초·중등 교육과정에서 운영할 인공지능 교육의 목표와 내용을 담았습니다.",
       links=[dict(t="PDF", h="http://computing.or.kr/wp-content/uploads/2020/02/AI-Education-Framework-1-for-Korea.pdf")]),
 ]
+BAD_DOI = {"10.14352/jkaie.2016.20.5.527"}   # doi.org에 없는 번호(2026-12-05 확인). 서지 페이지로 잇는다
 def norm(t): return re.sub(r"[\W_]+", "", t).lower()
 out = list(FIXED); seen = {norm(o["title"]) for o in out}
 skip = ("생성형ai교실속협력파트너",)
-for x in json.load(io.open(src, encoding="utf-8")):
+# 이전 연구(../논문/한선관_연구목록_이전.json, 1999~)에서는 인공지능 교육, 컴퓨팅 사고, SW 교육과 닿는 것만 싣는다.
+# ICT 활용, 이러닝, 에이전트 같은 그 밖의 연구와 번역서는 폴더에만 둔다.
+CT = "컴퓨팅 사고·SW 교육"
+AI_T = {norm("의미분별법을 이용한 초등학생의 인공지능에 대한 이미지"): ["이해"], norm("초등 교사들의 인공지능에 관한 교육적 인식"): ["교사·교육과정"]}
+def older():
+    f = os.path.join(os.path.dirname(src), "한선관_연구목록_이전.json")
+    if not os.path.exists(f): return []
+    res = []
+    for x in json.load(io.open(f, encoding="utf-8")):
+        th = set(x.get("theme") or []); ai = re.search(r"인공지능|AI|챗GPT|Artificial Intelligence", x["title"], re.I)
+        if "옮긴이" in (x.get("note") or ""): continue
+        if not (ai or th & {"컴퓨팅 사고", "SW·코딩 교육"}): continue
+        x = dict(x)
+        x["title"] = re.sub(r"\s*\((?:그림|2 기하편)[^)]*\)|(?<=[가-힣])\d\)$", "", x["title"]).strip()
+        x["theme"] = AI_T.get(norm(x["title"]), [] if ai else [CT])
+        res.append(x)
+    return res
+for x in json.load(io.open(src, encoding="utf-8")) + older():
     k = norm(x["title"])
     if k in seen or any(k.startswith(s) for s in skip): continue
     seen.add(k)
     doi = (x.get("doi") or "").replace("https://doi.org/", "").strip()
     url = ("https://doi.org/" + doi) if doi else (x.get("url") or "")
-    if doi.startswith("10.25020"): url = x.get("url") or url   # 교육논총 DOI는 가는 곳이 없어져서 서지 페이지로 잇는다
+    if doi.startswith("10.25020") or doi in BAD_DOI: url = x.get("url") or url   # 교육논총 DOI는 가는 곳이 없어져서 서지 페이지로 잇는다
     paren = r"\s*\((?!\d+\))[^)]*\)"   # 7(2) 같은 호수는 남기고 (통권 17호, 2025.12) 같은 덧말만 뺀다
     venue = re.sub(paren, "", x.get("venue") or "").strip()
     vip = re.sub(paren, "", x.get("volume_issue_pages") or "").strip().rstrip(",")

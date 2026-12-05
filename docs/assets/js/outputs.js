@@ -32,7 +32,7 @@
   var list=document.getElementById('outlist'); if(!list) return;
   var items=tier(3), state={type:"",theme:""}, STEP=12, shownN=STEP, more=document.getElementById('more');
   var TYPES=["논문","단행본","보고서","학술대회","기고"];
-  var THEMES=["협력","이해","가치·윤리","AI사고력","리터러시","모형·프레임워크","교사·교육과정","수업 적용"];
+  var THEMES=["협력","이해","가치·윤리","AI사고력","리터러시","모형·프레임워크","교사·교육과정","수업 적용","컴퓨팅 사고·SW 교육"];
   function draw(){
     var hit=items.filter(function(o){return (!state.type||o.type===state.type)&&(!state.theme||(o.theme||[]).indexOf(state.theme)>=0);});
     list.innerHTML=hit.length?hit.slice(0,shownN).map(small).join(""):'<li class="empty">해당하는 연구가 없습니다.</li>';

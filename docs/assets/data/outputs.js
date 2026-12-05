@@ -214,6 +214,21 @@ window.OUTPUTS = [
   "tier": 3,
   "type": "논문",
   "year": "2026",
+  "title": "Artificial Intelligence in Embodied Learning: A Systematic Literature Review",
+  "authors": "Jihye Kim, Sungwan Han",
+  "venue": "Journal of Computer Assisted Learning 42(6)",
+  "theme": [],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.1002/jcal.70359"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2026",
   "title": "생성형 AI 활용 교양 컴퓨팅 수업에서 예비 초등교사의 서술형 답안과 수업 활동 기록 간 불일치의 방향 분석",
   "authors": "김도용, 한선관",
   "venue": "컴퓨터교육학회 논문지 29(10), 79-88",
@@ -243,6 +258,40 @@ window.OUTPUTS = [
    {
     "t": "원문",
     "h": "https://www.earticle.net/Article/A488484"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2026",
+  "title": "초등 저학년 블록 코딩 수업 전후의 코딩 태도와 CT 수행 특성 분석",
+  "authors": "김지혜, 류미영, 홍수빈, 한선관",
+  "venue": "인공지능연구 논문지 7(4), 18-29",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.52618/aied.2026.7.4.2"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2026",
+  "title": "초등 정보교육에서 디자인 저널을 활용한 반성적 기록 활동과 컴퓨팅 사고력 변화",
+  "authors": "김도용, 한선관",
+  "venue": "인공지능연구 논문지 7(1), 62-71",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.52618/aied.2026.7.1.6"
    }
   ]
  },
@@ -416,6 +465,38 @@ window.OUTPUTS = [
    {
     "t": "원문",
     "h": "https://www.earticle.net/Article/A445047"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "단행본",
+  "year": "2024",
+  "title": "챗GPT와 썸타기",
+  "authors": "한선관, 류미영, 김태령, 홍수빈, 임새이, 김도용",
+  "venue": "성안당",
+  "theme": [],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=352915078"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2024",
+  "title": "체화인지 기반의 EPL 교육 플랫폼에 관한 연구",
+  "authors": "Jihye Kim, SeungYeop Han, Sun Gwan Han",
+  "venue": "한국컴퓨터정보학회논문지 29(8), 201-208",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.9708/jksci.2024.29.08.201"
    }
   ]
  },
@@ -705,6 +786,23 @@ window.OUTPUTS = [
  },
  {
   "tier": 3,
+  "type": "논문",
+  "year": "2022",
+  "title": "특성화고등학교 프로그래밍 교육과정 문제점 개선 방향",
+  "authors": "성지석, 한선관",
+  "venue": "인공지능연구 논문지 3(3), 1-6",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.52618/aied.2022.3.3.1"
+   }
+  ]
+ },
+ {
+  "tier": 3,
   "type": "단행본",
   "year": "2021",
   "title": "AI 사고를 위한 인공지능 교육",
@@ -719,6 +817,23 @@ window.OUTPUTS = [
    {
     "t": "원문",
     "h": "https://ebook-product.kyobobook.co.kr/dig/epd/sam/E000003079958"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2021",
+  "title": "SW융합 기반 노벨엔지니어링(NE)이 읽기동기와 학습몰입에 미치는 효과",
+  "authors": "김태령, 한선관",
+  "venue": "교육논총 41(2), 29-48",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.25020/je.2021.41.2.29"
    }
   ]
  },
@@ -744,6 +859,23 @@ window.OUTPUTS = [
   "tier": 3,
   "type": "논문",
   "year": "2021",
+  "title": "비대면 온라인 환경에서 SW기반 메이커교육의 효과성 비교 : 자기효능감, 학습동기, 흥미도의 관점에서",
+  "authors": "김태령, 한선관",
+  "venue": "정보교육학회논문지 25(3), 571-578",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.14352/jkaie.2021.25.3.571"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2021",
   "title": "선행조직자를 활용한 인공지능교육 프로그램의 개발과 적용",
   "authors": "한선관",
   "venue": "교육논총 41(1), 23-40",
@@ -755,6 +887,23 @@ window.OUTPUTS = [
    {
     "t": "원문",
     "h": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002698610"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2021",
+  "title": "예비교사를 위한 온라인 피지컬 컴퓨팅 교육과정 개발과 적용",
+  "authors": "김태령, 한선관",
+  "venue": "정보교육학회논문지 25(4), 621-632",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.14352/jkaie.2021.25.4.621"
    }
   ]
  },
@@ -829,6 +978,40 @@ window.OUTPUTS = [
  },
  {
   "tier": 3,
+  "type": "논문",
+  "year": "2021",
+  "title": "컴퓨팅 사고를 위한 로봇과 EPL 기반 코딩 교육 연구",
+  "authors": "권진솔, 한선관",
+  "venue": "인공지능연구 논문지 2(2), 21-30",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.52618/aied.2021.2.2.3"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "단행본",
+  "year": "2021",
+  "title": "코딩 대탐험 1~3",
+  "authors": "한선관, 김도용, 서정원",
+  "venue": "생능",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=269970180"
+   }
+  ]
+ },
+ {
+  "tier": 3,
   "type": "단행본",
   "year": "2021",
   "title": "한눈에 보이는 인공지능 그림책",
@@ -876,6 +1059,57 @@ window.OUTPUTS = [
    {
     "t": "원문",
     "h": "https://ebook-product.kyobobook.co.kr/dig/epd/ebook/4808931556858"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2020",
+  "title": "Cognitive Test Model for Computational Thinking",
+  "authors": "MiYoung Ryu, SeonKwan Han",
+  "venue": "인공지능연구 논문지 1(1), 1-14",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.earticle.net/Article/A391439"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "학술대회",
+  "year": "2020",
+  "title": "Computational Thinking Test Tool to Measure Cognitive Ability of K-12 Students",
+  "authors": "Miyoung Ryu, SeonKwan Han",
+  "venue": "Proceedings of the 51st ACM Technical Symposium on Computer Science Education 1319-1319",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.1145/3328778.3372594"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "단행본",
+  "year": "2020",
+  "title": "마이크로비트로 메이커 되기",
+  "authors": "한선관, 김병남, 김병철, 김영준, 문원태, 안성민, 홍수빈",
+  "venue": "생능",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=235769858"
    }
   ]
  },
@@ -989,6 +1223,23 @@ window.OUTPUTS = [
   "tier": 3,
   "type": "논문",
   "year": "2020",
+  "title": "차세대 소프트웨어(SW)교육 표준 모델 개발",
+  "authors": "김갑수, 구덕회, 김성백, 김수환, 김영식, 김자미, 김재현, 김창석, 김철, 김한일, 김현철, 박남제, 박정호, 박판우, 서인순, 서정연, 성영훈, 송태옥, 이영준, 이재호, 이정서, 이현아, 이형옥, 전수진, 전용주, 정영식, 정인기, 최숙영, 최정원, 한선관",
+  "venue": "정보교육학회논문지 24(4), 337-367",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.14352/jkaie.2020.24.4.337"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2020",
   "title": "초중등 인공지능 교육을 위한 프레임워크 기초 연구",
   "authors": "김태령, 류미영, 한선관",
   "venue": "인공지능연구 논문지 1(1), 31-42",
@@ -1007,6 +1258,23 @@ window.OUTPUTS = [
   "tier": 3,
   "type": "논문",
   "year": "2019",
+  "title": "교육용 프로그래밍 언어의 명령어에 관한 초등학생의 인지적 문제 분석과 해결방안",
+  "authors": "한선관",
+  "venue": "교육논총 39(2), 261-277",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.25020/je.2019.39.2.261"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2019",
   "title": "딥러닝 개념을 위한 인공지능 교육 프로그램",
   "authors": "류미영, 한선관",
   "venue": "정보교육학회논문지 23(6), 583-590",
@@ -1018,6 +1286,720 @@ window.OUTPUTS = [
    {
     "t": "원문",
     "h": "https://doi.org/10.14352/jkaie.2019.23.6.583"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "단행본",
+  "year": "2019",
+  "title": "스크래치 주니어 워크북",
+  "authors": "한선관, 조현룡, 채다혜",
+  "venue": "성안당",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=189106276"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2019",
+  "title": "컴퓨팅 사고 신장을 위한 디자인중심 코딩교육 프로그램 연구",
+  "authors": "한선관",
+  "venue": "교육논총 39(1), 169-184",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.25020/je.2019.39.1.169"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2019",
+  "title": "컴퓨팅 사고 중심의 SW교육 콘텐츠의 연구",
+  "authors": "류미영, 한선관",
+  "venue": "정보교육학회논문지 23(6), 521-528",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.14352/jkaie.2019.23.6.521"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "단행본",
+  "year": "2019",
+  "title": "컴퓨팅 사고를 위한 스크래치 3.0",
+  "authors": "한선관, 류미영, 김태령, 서정원, 송해남",
+  "venue": "생능",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=184187785"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "단행본",
+  "year": "2019",
+  "title": "컴퓨팅 사고를 위한 파이썬",
+  "authors": "한선관, 김태령",
+  "venue": "생능",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=184545665"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2018",
+  "title": "Computational Thinking에 대한 정보교육 교사들의 인식 비교",
+  "authors": "류미영, 한선관",
+  "venue": "교육논총 38(2), 1-19",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.25020/je.2018.38.2.1"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2018",
+  "title": "블록코딩 선행학습자를 위한 Python 교육 프로그램 개발",
+  "authors": "김태령, 한선관",
+  "venue": "정보교육학회논문지 22(1), 53-60",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.14352/jkaie.2018.22.1.53"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "단행본",
+  "year": "2018",
+  "title": "소프트웨어 교육 방법",
+  "authors": "한선관, 류미영",
+  "venue": "생능",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=130040862"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2018",
+  "title": "초등 교사들의 인공지능에 관한 교육적 인식",
+  "authors": "류미영, 한선관",
+  "venue": "정보교육학회논문지 22(3), 317-324",
+  "theme": [
+   "교사·교육과정"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.14352/jkaie.2018.22.3.317"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "단행본",
+  "year": "2018",
+  "title": "코딩 대탐험: 초등수학 연산편",
+  "authors": "한선관, 김도용",
+  "venue": "생능",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=143277431"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2018",
+  "title": "학습동기 향상을 위한 플립러닝 기반 SW 융합 교육",
+  "authors": "송해남, 류미영, 한선관",
+  "venue": "정보교육학회논문지 22(3), 325-333",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.14352/jkaie.2018.22.3.325"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "단행본",
+  "year": "2017",
+  "title": "스크래치 창의컴퓨팅",
+  "authors": "한선관, 홍수빈, 김슬기, 김미소",
+  "venue": "성안당",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=105191576"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2017",
+  "title": "의미분별법을 이용한 초등학생의 인공지능에 대한 이미지",
+  "authors": "류미영, 한선관",
+  "venue": "정보교육학회논문지 21(5), 527-535",
+  "theme": [
+   "이해"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.14352/jkaie.21.5.527"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2017",
+  "title": "컴퓨팅 사고 신장을 위한 놀이중심 SW교육 교수학습 전략",
+  "authors": "한선관",
+  "venue": "정보교육학회논문지 21(6), 657-664",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.14352/jkaie.21.6.657"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2016",
+  "title": "Computational Thinking 역량 평가를 위한 서술형 수행평가 도구",
+  "authors": "전수진, 한선관",
+  "venue": "정보교육학회논문지 20(3), 255-262",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.14352/jkaie.20.3.255"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "단행본",
+  "year": "2016",
+  "title": "소프트웨어 교육",
+  "authors": "한선관, 류미영",
+  "venue": "생능",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=82203404"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2016",
+  "title": "의미분별법에 의한 초등학생의 소프트웨어 이미지 분석",
+  "authors": "류미영, 한선관",
+  "venue": "정보교육학회논문지 20(5), 527-534",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.earticle.net/Article/A290726"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2016",
+  "title": "자녀의 소프트웨어 교육에 대한 학부모 의지에 미치는 요인의 구조방정식 모형",
+  "authors": "류미영, 한선관",
+  "venue": "정보교육학회논문지 20(5), 443-450",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.14352/jkaie.20.4.443"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2016",
+  "title": "컴퓨팅 사고 향상을 위한 UMC 수업전략의 개발과 적용",
+  "authors": "전수진, 한선관",
+  "venue": "정보교육학회논문지 20(2), 131-138",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.14352/jkaie.20.2.131"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2015",
+  "title": "Computational Thinking의 개념을 활용한 정보영재 판별도구의 개발",
+  "authors": "김현수, 한선관",
+  "venue": "정보교육학회논문지 19(3), 271-278",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.14352/jkaie.2015.19.3.271"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "단행본",
+  "year": "2015",
+  "title": "스크래치 마법 레시피 20",
+  "authors": "한선관, 홍희상, 서희정, 김안나, 최무영, 신나리",
+  "venue": "성안당",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=66353296"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2015",
+  "title": "초등 SW교육을 위한 CT교육 프로그램 개발",
+  "authors": "류미영, 한선관",
+  "venue": "정보교육학회논문지 19(1), 11-20",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.14352/jkaie.2015.19.1.11"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2015",
+  "title": "초등 SW교육을 위한 방과후 컴퓨터교실의 실태 분석",
+  "authors": "이지현, 한선관",
+  "venue": "교육논총 35(1), 181-192",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.25020/je.2015.35.1.181"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2015",
+  "title": "초등 SW교육의 필요성에 대한 학부모의 인식 분석",
+  "authors": "한선관, 김수환",
+  "venue": "정보교육학회논문지 19(2), 187-196",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.14352/jkaie.2015.19.2.187"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2014",
+  "title": "스크래치데이 참여학생들의 SW 교육에 대한 인식 연구",
+  "authors": "김수환, 한선관",
+  "venue": "정보교육학회논문지 18(4), 461-470",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.14352/jkaie.2014.18.4.461"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2012",
+  "title": "Computational Thinking 향상을 위한 디자인기반 학습",
+  "authors": "김수환, 한선관",
+  "venue": "정보교육학회논문지 16(3), 319-326",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.earticle.net/Article/A184248"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2012",
+  "title": "의미분별법에 의한 초ㆍ중학생의 ‘로봇’ 이미지 분석",
+  "authors": "이철현, 한선관",
+  "venue": "실과교육연구 18(4), 85-108",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.17055/jpaer.2012.18.4.85"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2011",
+  "title": "Computational Literacy 교육에서 다중지능전략 교육방법의 효과",
+  "authors": "김수환, 한선관, 한희섭, 김현철",
+  "venue": "컴퓨터교육학회논문지 14(6), 11-18",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://koreascience.kr/article/JAKO201127140592052.page"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "학술대회",
+  "year": "2011",
+  "title": "EPL을 활용한 초등 정보 영재 판별 도구의 개발",
+  "authors": "김현수, 김수환, 한선관",
+  "venue": "한국정보교육학회 학술대회논문집 2011.01a, 203-209",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://koreascience.kr/article/CFKO201123552846048.page"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2011",
+  "title": "언플러그드 에듀테인먼트 교육프로그램의 개발",
+  "authors": "한선관, 신수범",
+  "venue": "정보교육학회논문지 15(2), 201-208",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.earticle.net/Article/A146057"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2011",
+  "title": "언플러그드 컴퓨팅과 EPL을 이용한 초등정보영재교육프로그램의 개발",
+  "authors": "한선관",
+  "venue": "정보교육학회논문지 15(1), 31-38",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.earticle.net/Article/A139609"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2011",
+  "title": "프로그래밍 과정에서 나타나는 초보학습자들의 행동 및 사고과정 분석",
+  "authors": "김수환, 한선관, 김현철",
+  "venue": "컴퓨터교육학회논문지 14(1), 13-21",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://koreascience.kr/article/JAKO201127140592403.page"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2010",
+  "title": "Computational Literacy 교육에서 프로그래밍 능력과 학습자 특성에 관한 연구 - 학습스타일과 다중지능을 중심으로 -",
+  "authors": "김수환, 한선관, 김현철",
+  "venue": "컴퓨터교육학회논문지 13(2), 15-23",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://koreascience.kr/article/JAKO201027140592701.page"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2010",
+  "title": "EPL을 활용한 수학문제해결 통합교육프로그램의 학년 수준 비교",
+  "authors": "한선관, 김수환",
+  "venue": "정보교육학회논문지 14(3), 311-318",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.earticle.net/Article/A128626"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2010",
+  "title": "스크래치 프로그래밍을 활용한 게임중독 치료 프로그램의 개발",
+  "authors": "한선관, 김수환, 서정보",
+  "venue": "정보교육학회논문지 14(1), 61-68",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.earticle.net/Article/A117644"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "학술대회",
+  "year": "2009",
+  "title": "How Can We Teach Computational Literacy to All Levels of Students?",
+  "authors": "SooHwan Kim, SeonKwan Han, HyeonCheol Kim",
+  "venue": "2009 Fifth International Joint Conference on INC, IMS and IDC 1395-1400",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.1109/ncm.2009.192"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2009",
+  "title": "언플러그드 컴퓨팅을 이용한 예비교사의 정보교육 사례 연구",
+  "authors": "한희섭, 한선관",
+  "venue": "정보교육학회논문지 13(1), 23-30",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.earticle.net/Article/A104783"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2009",
+  "title": "초등학생들의 학습 스타일과 스크래치 언어 활용 교육의 상관성 분석",
+  "authors": "한선관, 한희섭",
+  "venue": "정보교육학회논문지 13(3), 351-358",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.earticle.net/Article/A112135"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "학술대회",
+  "year": "2009",
+  "title": "프로그래밍 교육에서 학습스타일과 다중지능을 고려한교육방안",
+  "authors": "조은애, 김수환, 한선관",
+  "venue": "한국정보교육학회 학술대회논문집 2009.08a, 61-66",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://koreascience.kr/article/CFKO200935044009361.page"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2007",
+  "title": "초등학생을 위한 컴퓨터과학의 언플러그드 학습 방법 연구",
+  "authors": "한선관, 김경신",
+  "venue": "정보교육학회논문지 11(4), 497-504",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.earticle.net/Article/A98119"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "학술대회",
+  "year": "2005",
+  "title": "초등학생들의 논리적 사고력 신장을 위한 선언적 프로그래밍의 교육",
+  "authors": "김윤식, 한선관",
+  "venue": "한국정보교육학회 학술대회논문집 2005.08a, 69-77",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://koreascience.kr/article/CFKO200534939593976.page"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "학술대회",
+  "year": "2004",
+  "title": "소프트웨어공학과 초등교육",
+  "authors": "박성순, 한선관, 이철환",
+  "venue": "한국정보교육학회 학술대회논문집 2004.08a, 3-10",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://koreascience.kr/article/CFKO200434939592456.page"
    }
   ]
  }
