@@ -114,9 +114,9 @@ section.band{padding:72px 0;border-top:1px solid var(--line)}
 .page-h{padding-top:56px;padding-bottom:34px}
 .page-h h1{font-size:52px}
 .page-h p{margin:16px 0 0;color:var(--text);font-size:18px;max-width:40em}
-.tabs{display:flex;gap:28px;border-bottom:2px solid var(--ink);overflow-x:auto;scrollbar-width:none}
+.tabs{display:flex;flex-wrap:wrap;gap:4px 24px;border-bottom:2px solid var(--ink)}
 .tabs::-webkit-scrollbar{display:none}
-.tabs button{font-weight:600;font-size:16px;color:var(--sub);background:none;border:0;border-bottom:3px solid transparent;padding:0 0 12px;cursor:pointer;white-space:nowrap}
+.tabs button{font-weight:600;font-size:16px;color:var(--sub);background:none;border:0;border-bottom:3px solid transparent;padding:8px 0 10px;cursor:pointer;white-space:nowrap}
 .tabs button i{font-style:normal;font-weight:500;font-size:14px;margin-left:3px}
 .tabs button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
 .subtabs{display:flex;gap:8px 18px;flex-wrap:wrap;padding:16px 0 4px;font-size:15px}
