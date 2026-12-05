@@ -229,6 +229,23 @@ window.OUTPUTS = [
   "tier": 3,
   "type": "논문",
   "year": "2026",
+  "title": "UNESCO(2024) 역량 체계에 기반한 초등교사의 AI 교육을 위한 교육요구도 분석",
+  "authors": "김지현, 이철현",
+  "venue": "인공지능연구 논문지 7(1), 40-50",
+  "theme": [
+   "교사·교육과정"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.52618/aied.2026.7.1.4"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2026",
   "title": "생성형 AI 활용 교양 컴퓨팅 수업에서 예비 초등교사의 서술형 답안과 수업 활동 기록 간 불일치의 방향 분석",
   "authors": "김도용, 한선관",
   "venue": "컴퓨터교육학회 논문지 29(10), 79-88",
@@ -240,6 +257,23 @@ window.OUTPUTS = [
    {
     "t": "원문",
     "h": "https://doi.org/10.32431/kace.2026.29.10.007"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2026",
+  "title": "생성형 AI 활용 진로교육이 초등학생의 진로성숙도와 진로 자기효능감에 미치는 영향",
+  "authors": "최서진, 이철현",
+  "venue": "인공지능연구 논문지 7(2), 33-49",
+  "theme": [
+   "수업 적용"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.52618/aied.2026.7.2.4"
    }
   ]
  },
@@ -333,6 +367,23 @@ window.OUTPUTS = [
   "tier": 3,
   "type": "논문",
   "year": "2025",
+  "title": "2022 개정 초등학교 교육과정의 디지털·인공지능 관련 내용 분석",
+  "authors": "이철현",
+  "venue": "인공지능연구 논문지 6(3), 32-48",
+  "theme": [
+   "교사·교육과정"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.52618/aied.2025.6.3.4"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2025",
   "title": "AI 윤리 교육을 위한 ChatGPT의 윤리적 요인에 대한 고찰",
   "authors": "류미영, 천종필, 한선관",
   "venue": "인공지능연구 논문지 6(1), 37-46",
@@ -361,6 +412,23 @@ window.OUTPUTS = [
    {
     "t": "원문",
     "h": "https://doi.org/10.52618/aied.2025.6.2.2"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2025",
+  "title": "Undergraduate students’ perspectives of generative AI ethics",
+  "authors": "Tianxiao Yang, Jongpil Cheon, Moon-Heum Cho, Min Huang, Naydu Cusson",
+  "venue": "International Journal of Educational Technology in Higher Education 22(1)",
+  "theme": [
+   "가치·윤리"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.1186/s41239-025-00533-1"
    }
   ]
  },
@@ -436,6 +504,18 @@ window.OUTPUTS = [
   "tier": 3,
   "type": "논문",
   "year": "2024",
+  "title": "생성형 인공지능을 활용한 스포츠 전술 수업이 초등학생의 체육 수행 능력에 미치는 영향",
+  "authors": "박용훈, 이철현",
+  "venue": "교육논총 44(4), 93-104",
+  "theme": [
+   "수업 적용"
+  ],
+  "links": []
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2024",
   "title": "인간-인공지능 협력에 대한 교사들의 인식",
   "authors": "임새이, 한선관",
   "venue": "인공지능연구 논문지 5(2), 82-97",
@@ -455,6 +535,35 @@ window.OUTPUTS = [
   "tier": 3,
   "type": "논문",
   "year": "2024",
+  "title": "인공지능 교수역량에 대한 초등학교 전문강사의 교육요구도 분석",
+  "authors": "이철현",
+  "venue": "인공지능연구 논문지 5(2), 73-82",
+  "theme": [
+   "교사·교육과정"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.52618/aied.2024.5.2.7"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2024",
+  "title": "인공지능 기반 맞춤형 학습이 농촌지역 학생들의 수학학습에 미치는 효과",
+  "authors": "황지유, 이철현",
+  "venue": "교육논총 44(1), 1-16",
+  "theme": [
+   "수업 적용"
+  ],
+  "links": []
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2024",
   "title": "인공지능윤리교육을 위한 AI모델의 활용 실태 연구",
   "authors": "노희수, 한선관",
   "venue": "인공지능연구 논문지 5(1), 27-35",
@@ -465,6 +574,23 @@ window.OUTPUTS = [
    {
     "t": "원문",
     "h": "https://www.earticle.net/Article/A445047"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2024",
+  "title": "인공지능을 활용한 실과 생활자원 관리 교육 프로그램이 초등학생의 자기조절력에 미치는 영향",
+  "authors": "이주현, 이철현",
+  "venue": "인공지능연구 논문지 5(1), 10-26",
+  "theme": [
+   "수업 적용"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.52618/aied.2024.5.1.2"
    }
   ]
  },
@@ -538,6 +664,24 @@ window.OUTPUTS = [
   "tier": 3,
   "type": "논문",
   "year": "2023",
+  "title": "2015 개정 교육과정 ‘인공지능 수학’ 교과서의 텍스트 자료 표현 및 분류 내용 분석",
+  "authors": "김경진, 윤주연, 이철현",
+  "venue": "인공지능연구 논문지 4(1), 1-14",
+  "theme": [
+   "교사·교육과정",
+   "이해"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.52618/aied.2022.4.1.1"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2023",
   "title": "가치 중심 인공지능 교재 개발 연구",
   "authors": "홍수빈, 한선관",
   "venue": "인공지능연구 논문지 4(2), 44-53",
@@ -551,6 +695,19 @@ window.OUTPUTS = [
     "h": "https://doi.org/10.52618/aied.2023.4.2.4"
    }
   ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2023",
+  "title": "게이미피케이션 기반 인공지능 윤리교육 프로그램이 초등학생들의 인공지능 윤리 의식에 미치는 영향",
+  "authors": "원호준, 이철현",
+  "venue": "교육논총 43(4), 29-40",
+  "theme": [
+   "가치·윤리",
+   "수업 적용"
+  ],
+  "links": []
  },
  {
   "tier": 3,
@@ -585,6 +742,23 @@ window.OUTPUTS = [
    {
     "t": "원문",
     "h": "https://doi.org/10.9708/jksci.2023.28.07.039"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2023",
+  "title": "중학교 교사의 인공지능 활용 교육에 대한 인식조사",
+  "authors": "이항구, 이철현",
+  "venue": "인공지능연구 논문지 4(3), 76-92",
+  "theme": [
+   "교사·교육과정"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.52618/aied.2023.4.3.8"
    }
   ]
  },
@@ -642,6 +816,24 @@ window.OUTPUTS = [
  },
  {
   "tier": 3,
+  "type": "학술대회",
+  "year": "2022",
+  "title": "AI Education & Research In the United States",
+  "authors": "천종필",
+  "venue": "한국인공지능교육학회 학술대회 2022.12, 19-40",
+  "theme": [
+   "교사·교육과정",
+   "리터러시"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.earticle.net/Article/A421834"
+   }
+  ]
+ },
+ {
+  "tier": 3,
   "type": "논문",
   "year": "2022",
   "title": "AI교육플랫폼을 활용한 인공지능 수업의 방향",
@@ -673,6 +865,37 @@ window.OUTPUTS = [
    {
     "t": "원문",
     "h": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002899769"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2022",
+  "title": "The Effect of Artificial Intelligence Education Program on Self-efficacy and Systems Thinking of Elementary Gifted Students",
+  "authors": "김태령",
+  "venue": "교육논총 42, 93-105",
+  "theme": [
+   "수업 적용",
+   "AI사고력"
+  ],
+  "links": []
+ },
+ {
+  "tier": 3,
+  "type": "학술대회",
+  "year": "2022",
+  "title": "교육과정 기반 자연어처리 교육 프로그램 개발",
+  "authors": "임새이",
+  "venue": "한국인공지능교육학회 학술대회 2022.12, 90-110",
+  "theme": [
+   "교사·교육과정",
+   "수업 적용"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.earticle.net/Article/A421837"
    }
   ]
  },
@@ -768,6 +991,42 @@ window.OUTPUTS = [
  },
  {
   "tier": 3,
+  "type": "학술대회",
+  "year": "2022",
+  "title": "인공지능 원리-의사결정트리 놀이 수업 구상",
+  "authors": "권수용, 임새이, 정수환, 조서윤",
+  "venue": "한국인공지능교육학회 학술대회 2022.12, 9-15",
+  "theme": [
+   "이해",
+   "수업 적용"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.earticle.net/Article/A421832"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "학술대회",
+  "year": "2022",
+  "title": "인공지능 윤리 가치 요소 중심의 통합적 인공지능 교육 프로그램 개발",
+  "authors": "김지현",
+  "venue": "한국인공지능교육학회 학술대회 2022.12, 142",
+  "theme": [
+   "가치·윤리",
+   "수업 적용"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.earticle.net/Article/A421857"
+   }
+  ]
+ },
+ {
+  "tier": 3,
   "type": "논문",
   "year": "2022",
   "title": "인공지능교육 플랫폼의 초중등 수업 적합성 연구",
@@ -788,6 +1047,18 @@ window.OUTPUTS = [
   "tier": 3,
   "type": "논문",
   "year": "2022",
+  "title": "인공지능교육을 위한 초등교사 교수역량의 교육요구도 분석",
+  "authors": "이철현",
+  "venue": "교육논총 42(2), 131-148",
+  "theme": [
+   "교사·교육과정"
+  ],
+  "links": []
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2022",
   "title": "특성화고등학교 프로그래밍 교육과정 문제점 개선 방향",
   "authors": "성지석, 한선관",
   "venue": "인공지능연구 논문지 3(3), 1-6",
@@ -798,6 +1069,23 @@ window.OUTPUTS = [
    {
     "t": "원문",
     "h": "https://doi.org/10.52618/aied.2022.3.3.1"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2022",
+  "title": "티처블 머신을 활용한 영어 융합 프로그램이 영어 학습부진 학생의 읽기 유창성에 미치는 영향",
+  "authors": "이세은, 이철현",
+  "venue": "인공지능연구 논문지 3(2), 1-13",
+  "theme": [
+   "수업 적용"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.52618/aied.2022.3.2.1"
    }
   ]
  },
@@ -819,6 +1107,36 @@ window.OUTPUTS = [
     "h": "https://ebook-product.kyobobook.co.kr/dig/epd/sam/E000003079958"
    }
   ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2021",
+  "title": "AI윤리교육을 위한 학습 요소 추출 및 교수학습모델 개발",
+  "authors": "류미영, 정종진",
+  "venue": "인공지능연구 논문지 2(1), 45-52",
+  "theme": [
+   "가치·윤리",
+   "수업 적용"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.52618/aied.2021.2.1.4"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2021",
+  "title": "Exploring the Content System of the Information Education Area in Practical Arts: Based on Competencies for the Age of Artificial Intelligence",
+  "authors": "이철현",
+  "venue": "교육논총 41(4), 23-51",
+  "theme": [
+   "교사·교육과정"
+  ],
+  "links": []
  },
  {
   "tier": 3,
@@ -927,6 +1245,41 @@ window.OUTPUTS = [
  },
  {
   "tier": 3,
+  "type": "학술대회",
+  "year": "2021",
+  "title": "인공지능 시대의 역량과 인공지능 교육과정 기반의 실과교과 정보교육과정 내용 체계 탐색",
+  "authors": "이철현",
+  "venue": "한국실과교육연구학회 학술발표대회 2021.11, 25-49",
+  "theme": [
+   "교사·교육과정"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.earticle.net/Article/A408996"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "학술대회",
+  "year": "2021",
+  "title": "인공지능과 메타버스의 교육적 활용과 이슈",
+  "authors": "천종필",
+  "venue": "한국인공지능교육학회 학술대회 2021.10, 64-85",
+  "theme": [
+   "이해",
+   "수업 적용"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.earticle.net/Article/A402936"
+   }
+  ]
+ },
+ {
+  "tier": 3,
   "type": "논문",
   "year": "2021",
   "title": "인공지능교육에 대한 초등교사의 인식 조사",
@@ -956,6 +1309,24 @@ window.OUTPUTS = [
    {
     "t": "원문",
     "h": "https://doi.org/10.52618/aied.2021.2.3.5"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2021",
+  "title": "초등학생 인공지능윤리교육을 위한 STEAM 프로그램 개발",
+  "authors": "김지언, 이철현",
+  "venue": "인공지능연구 논문지 2(1), 21-28",
+  "theme": [
+   "가치·윤리",
+   "수업 적용"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://doi.org/10.52618/aied.2021.2.1.2"
    }
   ]
  },
@@ -1047,6 +1418,42 @@ window.OUTPUTS = [
  },
  {
   "tier": 3,
+  "type": "논문",
+  "year": "2020",
+  "title": "AI 시대 역량 함양을 위한 실과 소프트웨어교육의 방향",
+  "authors": "이철현",
+  "venue": "실과교육연구 26(2), 41-64",
+  "theme": [
+   "교사·교육과정",
+   "리터러시"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.earticle.net/Article/A376192"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2020",
+  "title": "AI 요소 기술과 국내외 AI 교육과정에 기반한 AI 학습 요소 탐색",
+  "authors": "이철현, 김동만",
+  "venue": "인공지능연구 논문지 1(1), 21-30",
+  "theme": [
+   "교사·교육과정",
+   "이해"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.earticle.net/Article/A391441"
+   }
+  ]
+ },
+ {
+  "tier": 3,
   "type": "단행본",
   "year": "2020",
   "title": "AI 플레이그라운드",
@@ -1110,6 +1517,23 @@ window.OUTPUTS = [
    {
     "t": "원문",
     "h": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=235769858"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "학술대회",
+  "year": "2020",
+  "title": "미국의 AI 교육 현황",
+  "authors": "천종필",
+  "venue": "한국인공지능교육학회 학술대회 2020.10, 77-92",
+  "theme": [
+   "교사·교육과정"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.earticle.net/Article/A391555"
    }
   ]
  },
@@ -1240,6 +1664,23 @@ window.OUTPUTS = [
   "tier": 3,
   "type": "논문",
   "year": "2020",
+  "title": "초등교사의 인공지능교육 관심도 분석",
+  "authors": "이철현",
+  "venue": "실과교육연구 26(4), 1-20",
+  "theme": [
+   "교사·교육과정"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.earticle.net/Article/A385861"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2020",
   "title": "초중등 인공지능 교육을 위한 프레임워크 기초 연구",
   "authors": "김태령, 류미영, 한선관",
   "venue": "인공지능연구 논문지 1(1), 31-42",
@@ -1251,6 +1692,41 @@ window.OUTPUTS = [
    {
     "t": "원문",
     "h": "https://www.earticle.net/Article/A391442"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "논문",
+  "year": "2020",
+  "title": "컴퓨팅사고력 평가를 위한 자동화 문항 개발",
+  "authors": "이정원, 류미영",
+  "venue": "인공지능연구 논문지 1(2), 9-19",
+  "theme": [
+   "컴퓨팅 사고·SW 교육"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.earticle.net/Article/A391649"
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "type": "학술대회",
+  "year": "2020",
+  "title": "한국 인공지능 교육의 방향",
+  "authors": "류미영",
+  "venue": "한국인공지능교육학회 학술대회 2020.10, 93-112",
+  "theme": [
+   "모형·프레임워크",
+   "이해"
+  ],
+  "links": [
+   {
+    "t": "원문",
+    "h": "https://www.earticle.net/Article/A391556"
    }
   ]
  },

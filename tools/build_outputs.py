@@ -57,13 +57,31 @@ def older():
         x["theme"] = AI_T.get(norm(x["title"]), [] if ai else [CT])
         res.append(x)
     return res
-for x in json.load(io.open(src, encoding="utf-8")) + older():
+# 연구진의 연구(../논문/연구진_연구목록.json): 한선관이 저자에 없는 연구진의 인공지능 교육 연구. 서지 표기를 사이트 모양으로 고친다.
+def team():
+    f = os.path.join(os.path.dirname(src), "연구진_연구목록.json")
+    if not os.path.exists(f): return []
+    res = []
+    for x in json.load(io.open(f, encoding="utf-8")):
+        x = dict(x); v = x.get("volume_issue_pages") or ""
+        if (x.get("venue") or "").startswith("The Institute for Education and Research Gyeongin"): x["venue"] = "교육논총"
+        pg = re.search(r"pp?\.\s*([\d\-]+)", v); pg = pg.group(1) if pg else ""
+        m = re.search(r"(?:vol\.|Vol\.|제)\s*(\d+)권?\s*(?:no\.|No\.|제)\s*(\w+?)호?(?=\s|$)", v)
+        if m: v = "%s(%s)" % (m.group(1), m.group(2)) + (", " + pg if pg else "")
+        else:
+            ym = re.search(r"\d{4}\.\d{2}", v); v = ", ".join(t for t in [ym.group(0) if ym else "", pg] if t)
+        x["volume_issue_pages"] = v
+        if (x.get("doi") or "").startswith("10.25020"): x["url"] = ""   # 교육논총 DOI는 가는 곳이 없어졌다
+        if "컴퓨팅사고력" in x["title"]: x["theme"] = [CT]
+        res.append(x)
+    return res
+for x in json.load(io.open(src, encoding="utf-8")) + older() + team():
     k = norm(x["title"])
     if k in seen or any(k.startswith(s) for s in skip): continue
     seen.add(k)
     doi = (x.get("doi") or "").replace("https://doi.org/", "").strip()
     url = ("https://doi.org/" + doi) if doi else (x.get("url") or "")
-    if doi.startswith("10.25020") or doi in BAD_DOI: url = x.get("url") or url   # 교육논총 DOI는 가는 곳이 없어져서 서지 페이지로 잇는다
+    if doi.startswith("10.25020") or doi in BAD_DOI: url = x.get("url") or ""   # 교육논총 DOI는 가는 곳이 없어져서 서지 페이지로 잇는다
     paren = r"\s*\((?!\d+\))[^)]*\)"   # 7(2) 같은 호수는 남기고 (통권 17호, 2025.12) 같은 덧말만 뺀다
     venue = re.sub(paren, "", x.get("venue") or "").strip()
     vip = re.sub(paren, "", x.get("volume_issue_pages") or "").strip().rstrip(",")
