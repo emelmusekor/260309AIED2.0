@@ -6,7 +6,7 @@
 <title>산출물 | AI교육 2.0</title>
 <meta name="description" content="AI교육 2.0 연구의 보고서, 단행본, 워크북, 논문을 한곳에서 찾아봅니다.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/site.css?v=1205c">
 </head>
 <body data-root="../">
 <a class="skip" href="#main">본문으로</a>
@@ -19,17 +19,27 @@
 <main id="main">
   <div class="wrap page-h">
     <h1>산출물</h1>
-    <p>AI교육 2.0과 인간-AI 협력을 주제로 한 보고서, 단행본, 워크북, 논문입니다.</p>
+    <p>AI교육 2.0의 보고서와 책, 학회와 연구소의 활동, 연구진의 연구를 모았습니다.</p>
   </div>
-  <div class="wrap">
-    <div class="tabs" id="tabs" role="group" aria-label="유형"></div>
-    <div class="subtabs" id="themes" role="group" aria-label="주제"></div>
-    <ul class="outs" id="outlist"></ul>
-  </div>
+  <section class="wrap tier">
+    <h2>AI교육 2.0</h2>
+    <ul class="cards" id="feat"></ul>
+  </section>
+  <section class="wrap tier" id="org-sec" hidden>
+    <h2>학회와 연구소</h2>
+    <ul class="cards" id="mid"></ul>
+  </section>
+  <section class="wrap tier">
+    <h2>연구진의 연구</h2>
+    <div class="tabs" id="themes" role="group" aria-label="주제"></div>
+    <div class="subtabs" id="tabs" role="group" aria-label="유형"></div>
+    <ul class="cards sm" id="outlist"></ul>
+    <p class="more-row"><button type="button" class="btn" id="more" hidden>더 보기</button></p>
+  </section>
 </main>
 
 <footer><div class="wrap"><div><b>AI교육 2.0</b></div><div>한국인공지능교육학회 · AI교육연구소</div></div></footer>
-<script src="../assets/data/outputs.js"></script>
-<script src="../assets/js/outputs.js"></script>
+<script src="../assets/data/outputs.js?v=1205c"></script>
+<script src="../assets/js/outputs.js?v=1205c"></script>
 </body>
 </html>

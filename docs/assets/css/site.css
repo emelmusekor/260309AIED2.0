@@ -122,6 +122,7 @@ section.band{padding:72px 0;border-top:1px solid var(--line)}
 .subtabs{display:flex;gap:8px 18px;flex-wrap:wrap;padding:16px 0 4px;font-size:15px}
 .subtabs button{background:none;border:0;padding:2px 0;color:var(--sub);font-weight:600;cursor:pointer;border-bottom:1px solid transparent}
 .subtabs button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
+.subtabs button i{font-style:normal;font-weight:500;font-size:13px;margin-left:2px;opacity:.75;font-variant-numeric:tabular-nums}
 .outs{list-style:none;margin:0;padding:0}
 .out{display:grid;grid-template-columns:76px 56px 1fr auto;gap:20px;align-items:baseline;padding:24px 0;border-bottom:1px solid var(--line)}
 .out .type{font-size:15px;font-weight:700}
@@ -133,6 +134,40 @@ section.band{padding:72px 0;border-top:1px solid var(--line)}
 .out .go{font-size:15px;font-weight:700;border-bottom:1px solid currentColor}
 .out .go:hover{color:var(--base)}
 .empty{padding:40px 0;color:var(--sub)}
+
+/* 산출물 카드: 단계에 따라 크기가 다르다 */
+.tier{margin-bottom:72px}
+.tier>h2{font-size:28px;letter-spacing:-.03em;font-weight:800;margin:0 0 22px;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.card{border:1px solid var(--line);border-radius:6px;background:#fff;display:flex;flex-direction:column;min-width:0;overflow:hidden;transition:border-color .15s}
+.card:hover{border-color:var(--ink)}
+.card .meta{margin:0 0 8px;font-size:14px;color:var(--sub);font-variant-numeric:tabular-nums}
+.card .meta b{color:var(--ink);font-weight:700;margin-right:8px}
+.card h3{margin:0;letter-spacing:-.02em;font-weight:700}
+.card .by{margin:8px 0 0;font-size:15px;color:var(--sub);line-height:1.6}
+.card .gos{display:flex;gap:18px;flex-wrap:wrap;margin-top:auto;padding-top:18px}
+.card .go{font-size:15px;font-weight:700;border-bottom:1px solid currentColor}
+.card .go:hover{color:var(--base)}
+.card.big .cover{display:block;aspect-ratio:4/3;background:var(--soft);border-bottom:1px solid var(--line);overflow:hidden}
+.card.big .cover img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .25s}
+.card.big:hover .cover img{transform:scale(1.02)}
+.card.big .paper{display:flex;height:100%;align-items:flex-end;padding:26px;background:var(--ink);color:#fff}
+.card.big .paper b{font-size:26px;line-height:1.35;letter-spacing:-.03em;font-weight:700}
+.card.big .body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+.card.big h3{font-size:21px;line-height:1.45}
+.card.mid{padding:24px 26px 26px}
+.card.mid h3{font-size:20px;line-height:1.45}
+.card.mid .desc{margin:10px 0 0;font-size:16px;line-height:1.7;color:#3a4350}
+.cards.two-col{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cards.sm{gap:16px;margin-top:24px}
+.card.sm{padding:18px 20px 20px}
+.card.sm .meta{font-size:13.5px;margin-bottom:6px}
+.card.sm h3{font-size:16.5px;line-height:1.5}
+.card.sm .by{font-size:14px;margin-top:6px}
+.card.sm .gos{padding-top:14px}
+.card.sm .go{font-size:14px}
+.cards .empty{grid-column:1/-1;padding:40px 0;color:var(--sub)}
+.more-row{margin:28px 0 0;text-align:center}
 
 /* 소개 */
 .kv{display:grid;grid-template-columns:180px 1fr;border-top:2px solid var(--ink);margin:0}
@@ -179,6 +214,19 @@ footer b{color:var(--ink)}
   .out h3{font-size:18px}
   .out .gos{grid-column:2;margin-top:10px}
   .kv{grid-template-columns:96px 1fr}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .tier{margin-bottom:52px}
+  .tier>h2{font-size:24px}
+  .card.big h3{font-size:18px}
+  .card.big .body{padding:16px 16px 18px}
+  .card.big .paper{padding:16px}
+  .card.big .paper b{font-size:19px}
+  .card.mid{padding:18px 18px 20px}
+  .card.mid h3{font-size:18px}
+  .card.sm{padding:16px 16px 18px}
+}
+@media (max-width:640px){
+  .cards,.cards.two-col{grid-template-columns:1fr}
 }
 @media (max-width:420px){
   nav.menu{gap:14px}
