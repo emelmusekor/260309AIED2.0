@@ -1,0 +1,73 @@
+/* 읽기 화면 */
+:root{--hd:70px;--tocw:320px}
+@media (max-width:980px){:root{--hd:62px}}
+body.reading footer{margin-top:0}
+.shell{display:flex;flex-direction:column;height:calc(100vh - var(--hd));height:calc(100dvh - var(--hd));background:#fff}
+.shell.big{position:fixed;inset:0;height:auto;z-index:60}
+
+.rbar{display:flex;align-items:center;gap:8px 14px;padding:8px 20px;border-bottom:1px solid var(--line);background:#fff;flex:none}
+.rt{font-size:16px;line-height:1.4;letter-spacing:-.02em;font-weight:700;margin:0;flex:1 1 0;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rb{display:inline-flex;align-items:center;justify-content:center;height:36px;padding:0 14px;border:1px solid var(--ink);border-radius:4px;background:#fff;font-size:14.5px;font-weight:700;cursor:pointer;white-space:nowrap;line-height:1}
+.rb:hover:not(:disabled){background:#2b323d;color:#fff}
+.rb.fill,.rb[aria-pressed=true]{background:var(--ink);color:#fff}
+.rb.fill:hover,.rb[aria-pressed=true]:hover{background:#2b323d}
+.rb:disabled{border-color:var(--line);color:#a3aab4;cursor:default}
+.rnav,.rtools{display:flex;gap:6px}
+.pgno{display:flex;align-items:center;gap:6px;margin:0;font-size:15px;font-weight:600;color:var(--sub);white-space:nowrap;font-variant-numeric:tabular-nums}
+.pgno input{width:3.4em;height:36px;border:1px solid var(--line);border-radius:4px;text-align:center;font:inherit;font-weight:700;color:var(--ink);background:#fff;padding:0 4px}
+.pgno input:focus{border-color:var(--ink);outline:none}
+.tocbtn{display:none}
+
+.reader{flex:1;min-height:0;display:grid;grid-template-columns:var(--tocw) minmax(0,1fr)}
+.toc{overflow-y:auto;border-right:1px solid var(--line);padding:6px 0 28px;background:#fff;font-size:15px;line-height:1.5}
+.toc .ch{margin:0}
+.toc .chh{display:block;padding:14px 20px 8px;font-weight:800;font-size:15.5px;border-top:1px solid var(--line);letter-spacing:-.02em}
+.toc .ch:first-child .chh{border-top:0}
+.toc .chh:hover{text-decoration:underline}
+.toc .ch.cur .chh{border-top:2px solid var(--ink)}
+.toc .ch.cur:first-child .chh{border-top:0}
+.toc ul{list-style:none;margin:0;padding:0}
+.toc li a{display:flex;gap:12px;justify-content:space-between;align-items:baseline;padding:7px 20px 7px 28px;color:var(--text);border-left:3px solid transparent}
+.toc li a:hover{background:var(--soft)}
+.toc li a i{font-style:normal;font-size:13px;color:var(--sub);font-variant-numeric:tabular-nums;flex:none}
+.toc li a[aria-current]{border-left-color:var(--ink);background:var(--soft);color:var(--ink);font-weight:700}
+.scrim{display:none}
+
+.stage{position:relative;background:var(--soft);min-width:0}
+.stage-in{position:absolute;inset:0;overflow:auto;padding:16px;-webkit-overflow-scrolling:touch}
+.pages{min-height:100%;display:flex;justify-content:center;align-items:center;gap:0}
+.pg{display:block;padding:0;margin:0;border:0;background:none;cursor:zoom-in;min-width:0;line-height:0}
+.pg img{display:block;width:auto;height:auto;max-width:100%;max-height:calc(var(--sh,700px) - 32px);background:#fff;border:1px solid var(--line)}
+.pages.two .pg img{max-width:100%}
+.pages.two .pg{flex:0 1 auto}
+.stage.fitw .pg{cursor:zoom-out}
+.stage.fitw .pages{align-items:flex-start}
+.stage.fitw .pg{flex:1 1 0}
+.stage.fitw .pg img{width:100%;max-height:none}
+.stage.fitw .pages:not(.two) .pg{flex:0 1 1100px}
+.pg:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
+
+@media (max-width:980px){
+  .rbar{flex-wrap:wrap;padding:8px 14px}
+  .tocbtn{display:inline-flex}
+  .rt{flex:1 1 calc(100% - 90px);font-size:15px}
+  .rtools #mode{display:none}
+  .reader{grid-template-columns:minmax(0,1fr)}
+  .toc{position:fixed;top:0;bottom:0;left:0;width:min(86vw,340px);z-index:70;transform:translateX(-102%);transition:transform .2s;border-right:1px solid var(--ink)}
+  .shell.drawer .toc{transform:none}
+  .shell.drawer .scrim{display:block;position:fixed;inset:0;background:rgba(20,24,31,.4);z-index:65}
+  .stage-in{padding:8px}
+  .pg img{max-height:calc(var(--sh,500px) - 16px)}
+  .rbar{gap:8px}
+  .pgno{margin-right:auto}
+}
+@media (max-width:420px){
+  .rb{padding:0 10px;font-size:14px}
+  .rnav,.rtools{gap:4px}
+  .rbar{padding:8px 10px}
+}
+@media (prefers-reduced-motion:reduce){.toc{transition:none}}
+.rb[hidden]{display:none}
+.stage-in{overscroll-behavior:contain}
+.stage{touch-action:pan-y pinch-zoom}
+html:has(body.reading),body.reading{overscroll-behavior-x:none}

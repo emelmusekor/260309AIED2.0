@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>읽기 · AI교육 2.0</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/read.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로</a>
+<div class="stripe"><i></i><i></i><i></i><i></i></div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../">AI교육 2.0</a>
+  <nav class="menu" aria-label="주 메뉴"><a href="../">개념</a><a href="../outputs/" aria-current="page">산출물</a><a href="../about/">소개</a></nav>
+</div></header>
+<main id="main">
+<div class="shell" id="shell">
+  <div class="rbar">
+    <button class="rb tocbtn" id="tocBtn" type="button" aria-expanded="false" aria-controls="toc">차례</button>
+    <h1 class="rt" id="rt"></h1>
+    <form class="pgno" id="pgForm" autocomplete="off">
+      <input id="pgIn" type="text" inputmode="numeric" pattern="[0-9]*" aria-label="쪽 번호" value="1">
+      <span id="pgTot">/ 1</span>
+    </form>
+    <div class="rnav">
+      <button class="rb" id="prev" type="button">이전</button>
+      <button class="rb" id="next" type="button">다음</button>
+    </div>
+    <div class="rtools">
+      <button class="rb" id="mode" type="button" aria-pressed="false">두 쪽</button>
+      <button class="rb" id="big" type="button" aria-pressed="false">크게 보기</button>
+      <a class="rb fill" id="pdf" href="#" download>PDF 받기</a>
+    </div>
+  </div>
+  <div class="reader">
+    <nav class="toc" id="toc" aria-label="차례"></nav>
+    <div class="scrim" id="scrim"></div>
+    <div class="stage" id="stage"><div class="stage-in" id="stageIn"><div class="pages" id="pages"></div></div></div>
+  </div>
+</div>
+</main>
+<footer><div class="wrap"><div><b>AI교육 2.0</b></div><div>한국인공지능교육학회 · AI교육연구소</div></div></footer>
+<script src="../assets/data/books.js"></script>
+<script src="../assets/js/read.js"></script>
+</body>
+</html>
