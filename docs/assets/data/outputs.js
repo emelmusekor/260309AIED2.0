@@ -133,7 +133,7 @@ window.OUTPUTS = [
   "links": [
    {
     "t": "누리집",
-    "h": "https://www.aied.or.kr/"
+    "h": "http://aied.or.kr/"
    }
   ]
  },
@@ -1148,12 +1148,7 @@ window.OUTPUTS = [
   "theme": [
    "컴퓨팅 사고·SW 교육"
   ],
-  "links": [
-   {
-    "t": "원문",
-    "h": "https://doi.org/10.25020/je.2021.41.2.29"
-   }
-  ]
+  "links": []
  },
  {
   "tier": 3,
@@ -1740,12 +1735,7 @@ window.OUTPUTS = [
   "theme": [
    "컴퓨팅 사고·SW 교육"
   ],
-  "links": [
-   {
-    "t": "원문",
-    "h": "https://doi.org/10.25020/je.2019.39.2.261"
-   }
-  ]
+  "links": []
  },
  {
   "tier": 3,
@@ -1792,12 +1782,7 @@ window.OUTPUTS = [
   "theme": [
    "컴퓨팅 사고·SW 교육"
   ],
-  "links": [
-   {
-    "t": "원문",
-    "h": "https://doi.org/10.25020/je.2019.39.1.169"
-   }
-  ]
+  "links": []
  },
  {
   "tier": 3,
@@ -1860,12 +1845,7 @@ window.OUTPUTS = [
   "theme": [
    "컴퓨팅 사고·SW 교육"
   ],
-  "links": [
-   {
-    "t": "원문",
-    "h": "https://doi.org/10.25020/je.2018.38.2.1"
-   }
-  ]
+  "links": []
  },
  {
   "tier": 3,
@@ -2149,12 +2129,7 @@ window.OUTPUTS = [
   "theme": [
    "컴퓨팅 사고·SW 교육"
   ],
-  "links": [
-   {
-    "t": "원문",
-    "h": "https://doi.org/10.25020/je.2015.35.1.181"
-   }
-  ]
+  "links": []
  },
  {
   "tier": 3,

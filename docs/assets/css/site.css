@@ -232,3 +232,5 @@ footer b{color:var(--ink)}
   nav.menu{gap:14px}
   .brand{font-size:17px}
 }
+
+.menu a{min-width:44px;text-align:center}
