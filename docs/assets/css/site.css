@@ -234,3 +234,5 @@ footer b{color:var(--ink)}
 }
 
 .menu a{min-width:44px;text-align:center}
+
+@media(pointer:coarse){.card .go,.out .go,.sec-h .more,.brand{position:relative}.card .go::after,.out .go::after,.sec-h .more::after,.brand::after{content:"";position:absolute;inset:-9px -5px}}
