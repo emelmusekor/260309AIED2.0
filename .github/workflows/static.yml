@@ -2,11 +2,7 @@
 name: Deploy static content to Pages
 
 on:
-  # Runs on pushes targeting the default branch
-  push:
-    branches: ["master", "main", "codex-overnight0310"]
-
-  # Allows you to run this workflow manually from the Actions tab
+  # 공개판은 저장소 Pages 설정(docs 폴더)이 올립니다. 이 작업은 손으로 돌릴 때만 씁니다.
   workflow_dispatch:
 
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
