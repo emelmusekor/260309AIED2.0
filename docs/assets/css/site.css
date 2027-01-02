@@ -122,7 +122,7 @@ section.band{padding:72px 0;border-top:1px solid var(--line)}
 .subtabs{display:flex;gap:8px 18px;flex-wrap:wrap;padding:16px 0 4px;font-size:15px}
 .subtabs button{background:none;border:0;padding:2px 0;color:var(--sub);font-weight:600;cursor:pointer;border-bottom:1px solid transparent}
 .subtabs button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
-.subtabs button i{font-style:normal;font-weight:500;font-size:13px;margin-left:2px;opacity:.75;font-variant-numeric:tabular-nums}
+.subtabs button i{font-style:normal;font-weight:500;font-size:13px;margin-left:2px;font-variant-numeric:tabular-nums}
 .outs{list-style:none;margin:0;padding:0}
 .out{display:grid;grid-template-columns:76px 56px 1fr auto;gap:20px;align-items:baseline;padding:24px 0;border-bottom:1px solid var(--line)}
 .out .type{font-size:15px;font-weight:700}
